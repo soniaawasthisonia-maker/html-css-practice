@@ -1,0 +1,33 @@
+table{
+    border: 2.6px solid;
+
+}
+th,td{
+    border: 3px solid;
+    border-color: brown;
+    padding: 30px;
+    background-color: peachpuff;
+    font-family: cursive;
+    font-size: large;
+
+}
+th{
+    background-color: blanchedalmond;
+
+}
+td{
+    background-color: palevioletred;
+    font-style: italic;
+    transition: 2s;
+
+}
+td:hover{
+    background-color: aqua;
+    transform:rotate3d(2,5,6,45deg);
+}
+th:hover{
+    transform:rotateY(180deg);
+    transition: 2s;
+}
+
+

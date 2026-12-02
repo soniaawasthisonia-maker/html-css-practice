@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Marvel Story Explorer</title>
+
+    <link rel="stylesheet" href="verson2.css">
+</head>
+
+<body>
+
+    <!-- HERO SECTION -->
+
+    <header class="hero">
+        <p class="eyebrow">THE MARVEL CINEMATIC UNIVERSE</p>
+
+        <h1>Marvel Story Explorer</h1>
+
+        <p class="hero-text">
+            Explore the heroes, movies and events that shaped the Infinity Saga.
+        </p>
+
+        <button id="startButton" class="start-button">
+            Explore the Story ↓
+        </button>
+    </header>
+
+
+    <!-- SEARCH -->
+
+    <section class="controls">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="🔍 Search for a movie or hero..."
+        >
+
+        <div class="filter-buttons">
+
+            <button class="filter active" data-branch="all">
+                ALL
+            </button>
+
+            <button class="filter" data-branch="earth">
+                🌎 EARTH
+            </button>
+
+            <button class="filter" data-branch="cosmic">
+                🌌 COSMIC
+            </button>
+
+            <button class="filter" data-branch="mystic">
+                🔮 MYSTIC
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- TIMELINE -->
+
+    <section class="timeline-section" id="story">
+
+        <p class="section-label">THE JOURNEY</p>
+
+        <h2>Infinity Saga Timeline</h2>
+
+        <div class="timeline">
+
+            <div class="timeline-line"></div>
+
+            <div class="timeline-item">
+                <span>2008</span>
+                <strong>IRON MAN</strong>
+            </div>
+
+            <div class="timeline-item">
+                <span>2011</span>
+                <strong>THOR</strong>
+            </div>
+
+            <div class="timeline-item">
+                <span>2012</span>
+                <strong>THE AVENGERS</strong>
+            </div>
+
+            <div class="timeline-item">
+                <span>2015</span>
+                <strong>AGE OF ULTRON</strong>
+            </div>
+
+            <div class="timeline-item">
+                <span>2018</span>
+                <strong>INFINITY WAR</strong>
+            </div>
+
+            <div class="timeline-item">
+                <span>2019</span>
+                <strong>ENDGAME</strong>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- MOVIE TREE -->
+
+    <main class="story-tree">
+
+        <p class="section-label">CHOOSE YOUR PATH</p>
+
+        <h2>The Story Tree</h2>
+
+
+        <!-- ENDGAME -->
+
+        <button class="movie-card final-card" data-movie="endgame">
+
+            <span class="movie-icon">👑</span>
+
+            <div>
+                <h3>Avengers: Endgame</h3>
+
+                <p>
+                    The final battle of the Infinity Saga.
+                </p>
+
+                <span class="card-link">
+                    Explore story →
+                </span>
+            </div>
+
+        </button>
+
+
+        <div class="story-arrow">↓</div>
+
+
+        <!-- INFINITY WAR -->
+
+        <button class="movie-card infinity-card" data-movie="infinitywar">
+
+            <span class="movie-icon">💥</span>
+
+            <div>
+                <h3>Avengers: Infinity War</h3>
+
+                <p>
+                    Thanos begins his search for the Infinity Stones.
+                </p>
+
+                <span class="card-link">
+                    Explore story →
+                </span>
+            </div>
+
+        </button>
+
+
+        <div class="story-arrow">↓</div>
+
+
+        <!-- BRANCHES -->
+
+        <div class="branches">
+
+            <button
+                class="movie-card branch-card earth"
+                data-movie="earth"
+            >
+
+                <span class="movie-icon">🌎</span>
+
+                <div>
+                    <h3>Earth Branch</h3>
+
+                    <p>
+                        Heroes defending Earth.
+                    </p>
+
+                    <span class="card-link">
+                        Explore branch →
+                    </span>
+                </div>
+
+            </button>
+
+
+            <button
+                class="movie-card branch-card cosmic"
+                data-movie="cosmic"
+            >
+
+                <span class="movie-icon">🌌</span>
+
+                <div>
+                    <h3>Cosmic Branch</h3>
+
+                    <p>
+                        Heroes exploring the universe.
+                    </p>
+
+                    <span class="card-link">
+                        Explore branch →
+                    </span>
+                </div>
+
+            </button>
+
+
+            <button
+                class="movie-card branch-card mystic"
+                data-movie="mystic"
+            >
+
+                <span class="movie-icon">🔮</span>
+
+                <div>
+                    <h3>Mystic Branch</h3>
+
+                    <p>
+                        Magic, dimensions and strange powers.
+                    </p>
+
+                    <span class="card-link">
+                        Explore branch →
+                    </span>
+                </div>
+
+            </button>
+
+        </div>
+
+
+        <div class="story-arrow">↓</div>
+
+
+        <!-- EARLIER EVENTS -->
+
+        <div class="movie-grid">
+
+            <button class="movie-card" data-movie="ultron">
+
+                <span class="movie-icon">🤖</span>
+
+                <div>
+                    <h3>Age of Ultron</h3>
+                    <p>Earth faces an artificial intelligence threat.</p>
+                    <span class="card-link">Explore story →</span>
+                </div>
+
+            </button>
+
+
+            <button class="movie-card" data-movie="avengers">
+
+                <span class="movie-icon">🛡️</span>
+
+                <div>
+                    <h3>The Avengers</h3>
+                    <p>The original Avengers unite.</p>
+                    <span class="card-link">Explore story →</span>
+                </div>
+
+            </button>
+
+
+            <button class="movie-card" data-movie="ironman">
+
+                <span class="movie-icon">🦾</span>
+
+                <div>
+                    <h3>Iron Man</h3>
+                    <p>The beginning of Tony Stark's superhero journey.</p>
+                    <span class="card-link">Explore story →</span>
+                </div>
+
+            </button>
+
+
+            <button class="movie-card" data-movie="thor">
+
+                <span class="movie-icon">⚡</span>
+
+                <div>
+                    <h3>Thor</h3>
+                    <p>The God of Thunder is sent to Earth.</p>
+                    <span class="card-link">Explore story →</span>
+                </div>
+
+            </button>
+
+
+            <button class="movie-card" data-movie="hulk">
+
+                <span class="movie-icon">🧪</span>
+
+                <div>
+                    <h3>The Incredible Hulk</h3>
+                    <p>Bruce Banner struggles to control his alter ego.</p>
+                    <span class="card-link">Explore story →</span>
+                </div>
+
+            </button>
+
+        </div>
+
+    </main>
+
+
+    <!-- INFORMATION PANEL -->
+
+    <section id="infoMessage" class="info-panel">
+
+        <div class="info-content">
+
+            <span class="info-label">
+                MARVEL DATABASE
+            </span>
+
+            <h2>Choose a story</h2>
+
+            <p>
+                Select a movie or branch above to reveal its story,
+                characters and important events.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            MARVEL STORY EXPLORER
+        </p>
+
+        <span>
+            A personal HTML, CSS & JavaScript project.
+        </span>
+
+    </footer>
+
+
+    <script src="verson2.js"></script>
+
+</body>
+</html>

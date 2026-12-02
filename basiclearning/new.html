@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html>
+    <head>                             
+        <title>learning new</title>
+    </head>
+    <body>
+    <h1>HTML</h1>
+    <h2>HTML stands for Hyper  in Text Markup Language</h2>
+    <p>Hypertext and hyperlinks, and images-to define individual elements and tell web browsers how to visually display information.</p>
+    <h4>HTML is interpret structure sections, paragraphs, headings, links, and blockquotes for web pages and applications.</h4>
+    <p>Browsers automatically display each paragraph on a new line and add a small amount of vertical space (margin) before and after it.</p>
+    <img src="https://cdn.pixabay.com/photo/2025/07/16/07/19/british-shorthair-9717302_640.jpg" alt="pixabay" width="250" height="250">
+    <img src="images.jpg" alt="images" width="250" height="250">
+        <!-- Trigger Button -->
+<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#contactModal">
+  Contact Us
+</button>
+
+<!-- Contact Details Modal -->
+<div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content shadow">
+      
+      <!-- Modal Header -->
+      <div class="modal-header border-bottom">
+        <h5 class="modal-title fw-bold" id="contactModalLabel">Contact Details</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+
+      <!-- Modal Body -->
+      <div class="modal-body p-4">
+        <ul class="list-group list-group-flush">
+          
+          <li class="list-group-item d-flex justify-content-between align-items-center py-3">
+            <span class="text-muted small text-uppercase fw-semibold">Mobile Number</span>
+            <span class="fw-medium text-dark">+91 98765 43210</span>
+          </li>
+          
+          <li class="list-group-item d-flex justify-content-between align-items-center py-3">
+            <span class="text-muted small text-uppercase fw-semibold">Email ID</span>
+            <span class="fw-medium text-dark">contact@example.com</span>
+          </li>
+          
+          <li class="list-group-item d-flex justify-content-between align-items-center py-3">
+            <span class="text-muted small text-uppercase fw-semibold">Address</span>
+            <span class="fw-medium text-dark text-end">123 Business Avenue, Sector 4</span>
+          </li>
+          
+          <li class="list-group-item d-flex justify-content-between align-items-center py-3">
+            <span class="text-muted small text-uppercase fw-semibold">Pincode</span>
+            <span class="fw-medium text-dark">560001</span>
+          </li>
+          <button onclick="alert('Button clicked!')">click me</button>
+          <button id="myBtn">Click Me</button>
+
+<script>
+document.getElementById("myBtn").onclick = function() {
+  alert("Button clicked!");
+};
+</script>
+        </ul>
+      </div>
+
+      <!-- Modal Footer -->
+      <div class="modal-footer border-top-0 pt-0">
+        <button type="button" class="btn btn-secondary w-100" data-bs-dismiss="modal">Close</button>
+      </div>
+      <button id="greetBtn">Greet</button>
+
+<script>
+function greetUser(name) {
+  alert("Hello, " + name + "!");
+}
+<input type="text" onchange="alert('Value changed!')">
+
+document.getElementById("greetBtn").onclick = function() {
+  greetUser("Jeevan");
+};
+</script>
+
+
+
+    </div>
+  </div>
+</div>
+</body>
+<table border="2.5">
+    <tr>
+        <th>Name</th>
+        <th>class</th>
+        <th>roll.no</th>
+    </tr>
+    <tr>
+        <td>sonia</td>
+        <td>7th</td>
+        <td>43</td>
+    </tr>
+    <tr>
+        <td>sonali</td>
+        <td>7th</td>
+        <td>44</td>
+    </tr>
+    <tr>
+        <td>shubh</td>
+        <td>9th</td>
+        <td>45</td>
+    </tr>
+</table>
+<ul>
+    <li>apple</li>
+    <li>mango</li>
+    <li>kiwi</li>
+</ul>
+<ol>
+    <li>sonia</li>
+    <li>sonali</li>
+    <li>shubham</li>
+</ol>
+<body>
+    <p><b>my name is<br><br>sonia</b></p>
+    <p><i>my name is sonali</i></p>
+<form>
+    <!-- <!..Text input..> -->
+    <label for="Name">Name:</label>
+    <input type="text" id = "Name" Name = "studentname"><br><br>
+    <!-- <--email input..> -->
+    <label for = "email">Email:</label>
+    <input type="email" id="Email" Email = "studentemail"><br><br>
+    <!-- <---password-->
+    <label for = "password">Password:</label>
+    <input type ="password" id = "password" name = "studentpassword"><br><br>
+    <!-- password2 -->
+    <label for="password">password:</label>
+    <input type="password" id="email" name="passwordname"><br><br>
+    <!-- <--Radio Button-- -->
+    <p>Gender:</p>
+    <input type="radio" id ="Male" Name = "gender" value="Male">
+    <label for="Male"> Male</label>
+    <input type = "radio" id = "female" Name = "gender" value = "female">
+    <label for="female"> female</label><br><br>
+    <!-- class -->
+     <label for="class">Class:</label>
+     <input type ="Text" id ="Class" class = "studentclass"><br><br>
+
+     <!-- checkbox -->
+    <p>Subjects</p>
+    <input type="checkbox" id = "java" name = "subject" value = "java">
+    <label for="Java">Java</label>  
+    <input type="checkbox" id = "css" name = "subject" value = "CSS">
+    <label for="CSS">CSS</label> 
+    <input type="checkbox" id = "HTML" name = "subject" value = "HTML">
+    <label for="HTML">HTML</label><br><br>
+    
+    <!-- dropdown -->
+    <label for="Course">Course:</label>
+    <select name="course" id="course">
+      <option value="BCA">BCA</option>
+      <option value="MCA">MCA</option>
+      <option value="BTECH">BTECH</option>
+    <select><br><br>
+
+   <!-- textarea -->
+    <label for="Address">Address</label>
+    <textarea name="StudentAddress" id="Address" rows="4" cols="8"></textarea><br><br>
+
+
+    <!-- <--submit button--> 
+     <input type="submit"value="Register">
+</form>
+</body>
+
+
+</html>

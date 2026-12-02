@@ -1,0 +1,204 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+
+    background-image:url("background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    text-align: center;
+    font-family: cursive;
+
+    color: #F5F7FF;
+}
+h1 {
+    color:#7FDBFF;
+    font-size: 50px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+.instruction {
+    color: #B8C7E0;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.movie-box {
+    box-sizing: border-box;
+    width: 250px;
+    padding: 20px;
+    margin: 10px auto;
+
+    background-color: rgba(5, 12, 29, 0.88);
+    color: #F5F7FF;
+
+    border: 2px solid rgba(100, 190, 255, 0.75);
+    border-radius: 3px;
+
+    font-size: 18px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 0 12px rgba(0, 160, 255, 0.12),
+        inset 0 0 12px rgba(70, 100, 255, 0.05);
+}
+
+.movie-box:hover {
+    transform:scale(1.05);
+    transition: 0.3s;
+    border-color: #00D9FF;
+}
+.earth {
+    border-color: #00D9FF;
+}
+
+.cosmic {
+    border-color: #A78BFA;
+}
+
+.mystic {
+    border-color: #F0ABFC;
+}
+
+
+
+.arrow {
+    width: 3px;
+    height: 45px;
+    margin: 8px auto;
+
+    background: linear-gradient(
+        to bottom,
+        transparent,
+        #B8860B,
+        #FFD700,
+        #FFF1A8,
+        #FFD700,
+        #B8860B,
+        transparent
+    );
+
+    background-size: 100% 200%;
+    animation: energyFlow 1.8s linear infinite;
+
+    box-shadow:
+        0 0 6px rgba(255, 215, 0, 0.9),
+        0 0 14px rgba(255, 180, 0, 0.65),
+        0 0 25px rgba(255, 140, 0, 0.3);
+}
+
+
+@keyframes energyFlow {
+    from {
+        background-position: 0 100%;
+    }
+
+    to {
+        background-position: 0 0;
+    }
+}
+
+
+.small-text {
+    display:inline-block;
+    margin-top: 8px;
+    color: #B8C7E0;
+    font-size: 13px;
+    font-weight: normal;
+}
+.branch-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+    flex-wrap: wrap;
+    max-width: 900px;
+    margin: 20px auto;
+    position: relative;
+    padding-top: 25px;
+}
+
+.branch-container::after {
+    content: "";
+    position: absolute;
+    top: 12px;
+    left: 16%;
+    right: 16%;
+    height: 2px;
+    background: #FFD700;
+    box-shadow:
+        0 0 6px rgba(255, 215, 0, 0.8),
+        0 0 12px rgba(255, 180, 0, 0.4);
+}
+
+.branch-container .movie-box {
+    position: relative;
+}
+
+.branch-container .movie-box::before {
+    content: "";
+    position: absolute;
+    width: 2px;
+    height: 25px;
+    top: -26px;
+    left: 50%;
+    background: #FFD700;
+    box-shadow:
+        0 0 6px rgba(255, 215, 0, 0.8),
+        0 0 12px rgba(255, 180, 0, 0.4);
+}
+
+.endgame {
+    border-color: #FFD700;
+}
+.infinitywar {
+    border-color: #FF4D6D;
+}
+.ultron {
+    border-color: #FF8C42;
+}
+
+.avengers {
+    border-color: #FFD166;
+}
+.ironman {
+    border-color: #FF3B30;
+}
+
+.thor {
+    border-color: #4DA6FF;
+}
+
+.hulk {
+    border-color: #7CFC00;
+}
+
+#infoMessage {
+    width: 500px;
+    max-width: 90%;
+    margin: 30px auto;
+    padding: 20px;
+
+   
+    background-color: rgba(5, 12, 29, 0.94);
+    border: 1px solid rgba(100, 190, 255, 0.8);
+    border-radius: 3px;
+
+
+    color: #F5F7FF;
+
+    box-shadow:
+    0 0 18px rgba(0, 160, 255, 0.12),
+    inset 0 0 15px rgba(70, 100, 255, 0.04);
+}
+#infoMessage h2 {
+    color: #7FDBFF;
+    margin-top: 0;
+}
+
+#infoMessage p {
+    color: #B8C7E0;
+    font-size: 16px;
+}

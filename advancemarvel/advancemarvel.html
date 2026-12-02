@@ -1,0 +1,196 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#050713">
+    <title>MCU | Multiverse Archive</title>
+    <link rel="stylesheet" href="advancemarvel.css">
+    <script src="advancemarvel.js" defer></script>
+</head>
+<body>
+    <div class="space-glow" aria-hidden="true"></div>
+
+    <header class="topbar">
+        <a class="brand" href="#" aria-label="Multiverse Archive home">
+            <span class="brand-mark">M</span>
+            <span>MARVEL <small>MULTIVERSE ARCHIVE</small></span>
+        </a>
+        <div class="system-status">
+            <span class="status-dot"></span>
+            ARCHIVE ONLINE
+        </div>
+    </header>
+
+    <main class="page-shell">
+        <section class="intro">
+            <p class="eyebrow">TEMPORAL RESEARCH DIVISION / 001</p>
+            <h1>THE <span>MULTIVERSE</span><br>STORY TREE</h1>
+            <p class="subtitle">
+                Explore the events, timelines and cosmic branches
+                that shaped the Marvel Cinematic Universe.
+            </p>
+            <div class="intro-meta">
+                <span> <i></i> TIMELINE MAP</span>
+                <span>10 STORY NODES</span>
+                <span>INTERACTIVE ARCHIVE</span>
+            </div>
+        </section>
+
+        <section class="archive-layout">
+            <aside class="side-panel">
+                <p class="panel-label">ARCHIVE INDEX</p>
+                <div class="index-row"><span>01</span> Infinity Saga</div>
+                <div class="index-row"><span>02</span> Earth Timeline</div>
+                <div class="index-row"><span>03</span> Cosmic Timeline</div>
+                <div class="index-row"><span>04</span> Mystic Timeline</div>
+                <div class="panel-divider"></div>
+                <p class="panel-label">HOW TO EXPLORE</p>
+                <p class="side-copy">Select any story node to open its classified archive record.</p>
+                <div class="legend"><i class="legend-gold"></i> Major events</div>
+                <div class="legend"><i class="legend-blue"></i> Earth branch</div>
+                <div class="legend"><i class="legend-purple"></i> Mystic / cosmic</div>
+                <div class="system-code">FILE: MCU-001<br>ACCESS: PUBLIC</div>
+            </aside>
+
+            <div class="tree-panel">
+                <div class="tree-toolbar">
+                    <div>
+                        <span class="panel-label">CHRONOLOGY NETWORK</span>
+                        <p>STORY CONNECTIONS <span class="live-tag">LIVE</span></p>
+                    </div>
+                    <button id="resetView" class="reset-button" type="button">RESET VIEW ↺</button>
+                </div>
+
+                <div class="tree-viewport">
+                    <div class="tree-canvas">
+                        <svg class="connections" aria-hidden="true">
+                            <defs>
+                                <linearGradient id="energyGold" x1="0" y1="0" x2="0" y2="1">
+                                    <stop offset="0%" stop-color="#8a5b15"/>
+                                    <stop offset="50%" stop-color="#fff0a0"/>
+                                    <stop offset="100%" stop-color="#d49a2a"/>
+                                </linearGradient>
+                            </defs>
+                            <g id="connectionLines"></g>
+                        </svg>
+
+                        <div class="tree-content">
+                            <div class="tree-row single">
+                                <button class="movie-box endgame node" id="Endgamebox"
+                                    data-key="endgame" type="button">
+                                    <span class="node-index">EVENT 010</span>
+                                    <span class="node-title">👑 AVENGERS: ENDGAME</span>
+                                    <span class="node-subtitle">THE FINAL STAND</span>
+                                </button>
+                            </div>
+
+                            <div class="tree-row single">
+                                <button class="movie-box infinitywar node" id="Infinitybox"
+                                    data-key="infinitywar" type="button">
+                                    <span class="node-index">EVENT 009</span>
+                                    <span class="node-title">💥 AVENGERS: INFINITY WAR</span>
+                                    <span class="node-subtitle">THE SNAP / UNIVERSAL CRISIS</span>
+                                </button>
+                            </div>
+
+                            <div class="branch-grid">
+                                <button class="movie-box earth node" id="Earthbox"
+                                    data-key="earth" type="button">
+                                    <span class="node-index">BRANCH A / EARTH</span>
+                                    <span class="node-title">🌎 EARTH BRANCH</span>
+                                    <span class="node-subtitle">Civil War · Spider-Man · Black Panther</span>
+                                </button>
+
+                                <button class="movie-box cosmic node" id="Cosmicbox"
+                                    data-key="cosmic" type="button">
+                                    <span class="node-index">BRANCH B / COSMOS</span>
+                                    <span class="node-title">🌌 COSMIC BRANCH</span>
+                                    <span class="node-subtitle">Guardians · Thor: Ragnarok</span>
+                                </button>
+
+                                <button class="movie-box mystic node" id="Mysticbox"
+                                    data-key="mystic" type="button">
+                                    <span class="node-index">BRANCH C / MYSTIC</span>
+                                    <span class="node-title">🔮 MYSTIC BRANCH</span>
+                                    <span class="node-subtitle">Doctor Strange · Ant-Man &amp; Wasp</span>
+                                </button>
+                            </div>
+
+                            <div class="tree-row single">
+                                <button class="movie-box ultron node" id="AgeofUltron"
+                                    data-key="ultron" type="button">
+                                    <span class="node-index">EVENT 005</span>
+                                    <span class="node-title">🤖 AVENGERS: AGE OF ULTRON</span>
+                                    <span class="node-subtitle">THE AGE OF ARTIFICIAL INTELLIGENCE</span>
+                                </button>
+                            </div>
+
+                            <div class="tree-row single">
+                                <button class="movie-box avengers node" id="Avengersbox"
+                                    data-key="avengers" type="button">
+                                    <span class="node-index">EVENT 004</span>
+                                    <span class="node-title">🛡️ THE AVENGERS</span>
+                                    <span class="node-subtitle">NEW YORK / 2012</span>
+                                </button>
+                            </div>
+
+                            <div class="foundations">
+                                <button class="movie-box ironman node" id="Ironmanbox"
+                                    data-key="ironman" type="button">
+                                    <span class="node-index">ORIGIN 001</span>
+                                    <span class="node-title">🦾 IRON MAN</span>
+                                    <span class="node-subtitle">THE BEGINNING</span>
+                                </button>
+                                <button class="movie-box thor node" id="Thorbox"
+                                    data-key="thor" type="button">
+                                    <span class="node-index">ORIGIN 002</span>
+                                    <span class="node-title">⚡ THOR</span>
+                                    <span class="node-subtitle">GOD OF THUNDER</span>
+                                </button>
+                                <button class="movie-box hulk node" id="Hulkbox"
+                                    data-key="hulk" type="button">
+                                    <span class="node-index">ORIGIN 003</span>
+                                    <span class="node-title">🧪 THE INCREDIBLE HULK</span>
+                                    <span class="node-subtitle">GAMMA INCIDENT</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tree-footer">
+                    <span>◈ CONNECTIONS ARE ILLUSTRATIVE</span>
+                    <span>SELECT A NODE TO ACCESS DATA</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="infoMessage" class="detail-panel" aria-live="polite">
+            <div class="detail-image-wrap">
+                <img id="movieImage" alt="" hidden>
+                <div id="imagePlaceholder" class="image-placeholder">
+                    <span>MCU</span>
+                    <small>ARCHIVE IMAGE PENDING</small>
+                </div>
+            </div>
+            <div class="detail-copy">
+                <p class="panel-label" id="detailCategory">ARCHIVE RECORD / WAITING</p>
+                <h2 id="detailTitle">Unlock a Marvel Secret</h2>
+                <p id="detailDescription">Select a node in the story tree to reveal its archive record.</p>
+                <div class="detail-facts">
+                    <div><span>RELEASE</span><strong id="detailYear">—</strong></div>
+                    <div><span>CLASSIFICATION</span><strong id="detailType">UNLOCKED BY YOU</strong></div>
+                </div>
+                <p class="detail-note" id="detailFact">Your next discovery is one click away.</p>
+            </div>
+        </section>
+
+        <footer class="page-footer">
+            <span>MARVEL STORY TREE / FAN-MADE PROJECT</span>
+            <span>BUILT FOR MULTIVERSE EXPLORATION</span>
+        </footer>
+    </main>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MCU Tree Structure</title>
+
+    <!--CSS-Link-->
+
+    <link rel="stylesheet" href="familytree.css">
+</head>
+<body>
+    <h1>Marvel story tree</h1>
+    <p>click on any box to reveal its secret</p>
+    
+    <!-- 1. The Climax Peak -->
+
+    <button class="movie-box endgame" id="Endgamebox">👑 AVENGERS: ENDGAME</button>
+    <div class="arrow"></div>
+    <button class="movie-box infinitywar" id = "Infinitybox">💥 AVENGERS: INFINITY WAR</button>
+    <div class="arrow"></div>
+
+    <!-- 2. The Three Branches -->
+<div class="branch-container">
+
+    <button class="movie-box earth" id="Earthbox">🌎 EARTH BRANCH <span class="small-text">Civil War, Spider-Man, Black Panther</span></button>
+    <button class="movie-box cosmic" id = "Cosmicbox"> 🌌 COSMIC BRANCH <span class="small-text">Guardians of the Galaxy, Thor: Ragnarok</span></button>
+    <button class="movie-box mystic" id = "Mysticbox"> 🔮 MYSTIC BRANCH <span class="small-text"> Doctor Strange, Ant-man &amp; Wasp</span></button>
+
+</div>
+
+    <div class="arrow"></div>
+
+    <!-- 3. The Core Team Events -->
+
+
+    <button class="movie-box ultron" id = "AgeofUltron">🤖 AVENGERS: AGE OF ULTRON</button>
+    <div class="arrow"></div>
+    <button class = "movie-box avengers" id="Avengersbox">🛡️ THE AVENGERS (2012)</button>
+    <div class="arrow"></div>
+
+     <!-- 4. The Original Pillars -->
+
+    <button class = "movie-box ironman" id = "Ironmanbox">🦾 IRON MAN</button>
+    <button class = "movie-box thor" id = "Thorbox">⚡ THOR</button>
+    <button class = "movie-box hulk" id = "Hulkbox">🧪 HULK</button>
+
+    <!-- 5. Pop-up Message Box -->
+
+    <section id="infoMessage" aria-live="polite">
+        <h2>Unlock a Marvel Secret</h2>
+        <p>Click a movie box to read a Marvel fact!</p>
+    </section>
+
+
+    <!--Java Link-->
+    <script src="familytree.js"></script>
+
+ 
+</body>
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Navbar</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body style="
+    background-color: lavenderblush;
+    background-image: url(violet-flower-decoration-background.jpg);
+    background-size: cover;">
+<ul class="nav">
+     <svg xmlns="http://www.w3.org/2000/svg" width="72" height="73" fill="Lavender"class="bi bi-journal-bookmark" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M6 8V1h1v6.117L8.743 6.07a.5.5 0 0 1 .514 0L11 7.117V1h1v7a.5.5 0 0 1-.757.429L9 7.083 6.757 8.43A.5.5 0 0 1 6 8"/>
+  <path d="M3 0h10a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2v-1h1v1a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v1H1V2a2 2 0 0 1 2-2"/>
+  <path d="M1 5v-.5a.5.5 0 0 1 1 0V5h.5a.5.5 0 0 1 0 1h-2a.5.5 0 0 1 0-1zm0 3v-.5a.5.5 0 0 1 1 0V8h.5a.5.5 0 0 1 0 1h-2a.5.5 0 0 1 0-1zm0 3v-.5a.5.5 0 0 1 1 0v.5h.5a.5.5 0 0 1 0 1h-2a.5.5 0 0 1 0-1z"/>
+</svg>
+  <li class="nav-item">
+    <a class="nav-link" href = "#" data-bs-toggle="offcanvas" data-bs-target="#Introduction"><h4 style="color: white; font-style: italic;">Introduction 🎀</h4></a>
+  </li>
+  <li class="nav-item">
+   <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#writeYoursModal">
+      <h4 style="color: white; font-style: italic;">write yours ✍️</h4>
+    </a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="#"><h4 style="color: white; font-style: italic;">Memory 🗓️</h4></a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link disabled" aria-disabled="true"><h4 style="color: white; font-style: italic;">Discard 🍃</h4></a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href ="#" data-bs-toggle="modal" data-bs-target="#ContactUs"><h4 style="color: white; font-style: italic;">Contact Us 🍃</h4></a>
+  </li>
+</ul>
+<!----Write Yours-->
+<div class="modal fade" id="writeYoursModal" tabindex="-1" aria-labelledby="writeYoursModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-fullscreen">
+    <div class="modal-content" style="background-color: orchid;" >
+      <div class="modal-header">
+        <h5 class="modal-title" style="font-family: cursive;"><b>Pour Your Heart 💖</b></h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <p><h6 style="font-family: 'Comic Sans MS', cursive;"><i>"A quiet space for everything you haven't said out loud." 🕯️</i></h6></p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-primary">Save changes</button>
+      </div>
+    </div>
+  </div>
+</div>
+<!---introduction-->
+<div class="offcanvas offcanvas-start" data-bs-scroll="true" data-bs-backdrop="false" tabindex="-1" id="Introduction" aria-labelledby="IntroductionLabel">
+  <div class="offcanvas-header" style="background-color: rgb(214, 88, 210);">
+    <h5 class="offcanvas-title" id="offcanvasScrollingLabel"><i>Welcome Home 🏠</i></h5>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+  <div class="offcanvas-body" style="background-color: rgb(218, 157, 216);">
+    <p style="font-family: cursive;">Welcome to your little corner of the world. ✨<br>
+    This is a quiet, gentle space created just for you a safe haven to unload your heart🩷<br>capture fleeting everyday magic, and collect the moments that make your soul smile.🤍 🤍 💘 💝 ❣️ ✨<br>
+    Whether you're pouring out late-night thoughts, celebrating tiny victories💌 🫶 🧸 🎀 🌸 <br> or saving sweet memories you never want to forget, write without pressure or perfection. No judgment, no noise—just you, your thoughts, and as many pages as your story needs.
+    Take a deep breath, make yourself at home, and write yours. 🌸💭</p>
+    
+  </div>
+</div>
+
+<!--contactUs-->
+
+
+<div class="modal fade" id="ContactUs" tabindex="-1" aria-labelledby="ContactUsModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">New message</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <ul class="list-group">
+            <li class="list-group-item">An item</li>
+            <li class="list-group-item">A second item</li>
+            <li class="list-group-item">A third item</li>
+            <li class="list-group-item">A fourth item</li>
+            <li class="list-group-item">And a fifth one</li>
+        </ul>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-primary">Send message</button>
+        <button onclick="alert('Button clicked!')">click me</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="new..js"></script>
+
+</body>
+
+</html>
